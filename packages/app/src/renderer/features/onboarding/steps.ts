@@ -1,9 +1,10 @@
-import type onboarding from '../../../i18n/generated/en/onboarding';
+import type { ParseKeysWithoutVariables } from 'i18next';
 
 /** Each target is the `data-tour` attribute of an element. */
 export type TourTarget =
   'editor' | 'version-picker' | 'run' | 'publish' | 'console' | 'sidebar';
-type TourKey = keyof typeof onboarding;
+/** An `onboarding` key without variables, so `t(key)` takes it without options. */
+type TourKey = ParseKeysWithoutVariables<'onboarding'>;
 
 export interface TourStep {
   target: TourTarget;
