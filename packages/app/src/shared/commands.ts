@@ -3,10 +3,11 @@
  * namespace), an accelerator per platform and an enablement predicate. Predicates
  * are pure functions of the two stores, so main and the renderer agree.
  */
-import type main from '../i18n/generated/en/main';
+import type { ParseKeysWithoutVariables } from 'i18next';
 import type { AppState, Platform, WindowState } from './stores';
 
-export type LabelKey = keyof typeof main;
+/** A `main` key without variables, so `t(key)` takes it without options. */
+export type LabelKey = ParseKeysWithoutVariables<'main'>;
 
 /** One Electron accelerator for every platform, or a default plus per-platform overrides. */
 export type Accelerator =
