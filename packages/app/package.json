@@ -31,7 +31,7 @@
     "@sentry/electron": "^8.3.0",
     "i18next": "^27.2.2",
     "monaco-editor": "^0.57.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "react": "^19.2.8",
     "react-aria-components": "^1.21.1",
     "react-dom": "^19.2.8",
