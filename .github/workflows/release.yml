@@ -10,7 +10,7 @@ permissions: {}
 # Release paths never touch the Actions cache; enforced regardless of per-step settings.
 cache-mode: none
 
-# Each platform runs `publish --dry-run`; `release` runs `--from-dry-run`.
+# Each platform runs `make`; `release` uploads what they made with `--from-make`.
 # Jobs with secrets install with `--mode=skip-build`, so no dependency scripts
 # run there. Only `build-windows` (Azure), `attest` (Sigstore) and `release`
 # (the releaser app's token) can request OIDC tokens; `attest` runs no
@@ -70,7 +70,7 @@ jobs:
           APPLE_SIGNING_IDENTITY: 'Developer ID Application: OpenJS Foundation, Inc. (UY52UFTVTM)'
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_ID_PASSWORD: ${{ secrets.APPLE_ID_PASSWORD }}
-        run: yarn workspace electron-fiddle run publish --arch=${{ matrix.arch }} --dry-run # zizmor: ignore[use-trusted-publishing]
+        run: yarn workspace electron-fiddle make --arch=${{ matrix.arch }}
       - name: Check the app is notarized (macOS)
         if: runner.os == 'macOS'
         run: |
@@ -85,7 +85,7 @@ jobs:
           done
       - name: Build (Linux)
         if: runner.os == 'Linux'
-        run: yarn workspace electron-fiddle run publish --arch=${{ matrix.arch }} --dry-run # zizmor: ignore[use-trusted-publishing]
+        run: yarn workspace electron-fiddle make --arch=${{ matrix.arch }}
       - name: Check that the e2e driver is not packaged
         run: node tools/release-check-asar.mjs packages/app/out
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -156,7 +156,7 @@ jobs:
           AZURE_CODE_SIGNING_ENDPOINT: https://eus.codesigning.azure.net
           AZURE_CODE_SIGNING_ACCOUNT_NAME: OpenJS-CodeSigning
           AZURE_CODE_SIGNING_CERTIFICATE_PROFILE_NAME: Electron
-        run: yarn workspace electron-fiddle run publish --arch=${{ matrix.arch }} --dry-run # zizmor: ignore[use-trusted-publishing]
+        run: yarn workspace electron-fiddle make --arch=${{ matrix.arch }}
       - name: Check that the e2e driver is not packaged
         run: node tools/release-check-asar.mjs packages/app/out
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -230,7 +230,7 @@ jobs:
       - name: Publish to GitHub
         env:
           GITHUB_TOKEN: ${{ fromJSON(steps.secret-service.outputs.secrets).GITHUB_TOKEN }}
-        run: yarn workspace electron-fiddle run publish --from-dry-run # zizmor: ignore[use-trusted-publishing]
+        run: yarn workspace electron-fiddle run release --from-make # zizmor: ignore[use-trusted-publishing]
 
   notify-sentry-deploy:
     name: Notify Sentry Deploy
