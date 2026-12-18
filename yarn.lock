@@ -442,15 +442,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-msix@npm:8.0.0-alpha.10":
-  version: 8.0.0-alpha.10
-  resolution: "@electron-forge/maker-msix@npm:8.0.0-alpha.10"
+"@electron-forge/maker-msix@npm:8.0.1":
+  version: 8.0.1
+  resolution: "@electron-forge/maker-msix@npm:8.0.1"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.0-alpha.10"
-    "@electron-forge/maker-base": "npm:8.0.0-alpha.10"
-    "@electron-forge/shared-types": "npm:8.0.0-alpha.10"
+    "@electron-forge/core-utils": "npm:8.0.1"
+    "@electron-forge/maker-base": "npm:8.0.1"
+    "@electron-forge/shared-types": "npm:8.0.1"
     electron-windows-msix: "npm:^2.0.4"
-  checksum: 10c0/5e3c400be81ed2839797c633fd58736af2a40b8dccab1b70d161be4cef425f62dc20d13bba8133f1bdd0a9304edf7dbb6649e1b302f260d3b868ba5fa824969d
+  checksum: 10c0/7220ca383bb23555fb0639543e45e69faba4213306b66cc378625eb5693933763bb496f8fe6aafdf71b54dc1fad32efbcb72952eba8e9d35ffd95b024eb8100a
   languageName: node
   linkType: hard
 
@@ -2690,7 +2690,7 @@ __metadata:
   dependencies:
     "@electron-forge/cli": "npm:8.0.0-alpha.10"
     "@electron-forge/maker-deb": "npm:8.0.0-alpha.10"
-    "@electron-forge/maker-msix": "npm:8.0.0-alpha.10"
+    "@electron-forge/maker-msix": "npm:8.0.1"
     "@electron-forge/maker-rpm": "npm:8.0.0-alpha.10"
     "@electron-forge/maker-squirrel": "npm:8.0.1"
     "@electron-forge/maker-zip": "npm:8.0.0-alpha.10"
