@@ -656,7 +656,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@electron/get@npm:^5.0.0":
+"@electron/get@npm:^5.0.0, @electron/get@npm:^5.1.0":
   version: 5.1.0
   resolution: "@electron/get@npm:5.1.0"
   dependencies:
@@ -671,24 +671,6 @@ __metadata:
     undici:
       optional: true
   checksum: 10c0/50e037c7f64197a6efcd219a0796566422c3fec056134144530da4a15c8bfaa0c5e7233bcc0c9a56ccb1b4c5d86878da6911d237a527684d70619dfd7a3f9675
-  languageName: node
-  linkType: hard
-
-"@electron/get@npm:^5.1.0":
-  version: 5.1.1
-  resolution: "@electron/get@npm:5.1.1"
-  dependencies:
-    debug: "npm:^4.1.1"
-    env-paths: "npm:^3.0.0"
-    graceful-fs: "npm:^4.2.11"
-    progress: "npm:^2.0.3"
-    semver: "npm:^7.6.3"
-    sumchecker: "npm:^3.0.1"
-    undici: "npm:^7.24.4"
-  dependenciesMeta:
-    undici:
-      optional: true
-  checksum: 10c0/a70430bf79ee760388f2fcca9112dc1d673c05c326c53c8de2972359a449083d2e52f224e873827afb4802bf5e922a016e553a9c3a266cabb53dea2d9a163521
   languageName: node
   linkType: hard
 
