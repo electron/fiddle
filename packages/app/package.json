@@ -35,7 +35,7 @@
     "react": "^19.2.8",
     "react-aria-components": "^1.21.1",
     "react-dom": "^19.2.8",
-    "react-i18next": "^17.0.13",
+    "react-i18next": "^18.0.3",
     "semver": "^7.8.5",
     "sfw": "2.0.6",
     "update-electron-app": "^3.3.0",
