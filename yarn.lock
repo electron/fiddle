@@ -398,6 +398,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@electron-forge/core-utils@npm:8.1.1":
+  version: 8.1.1
+  resolution: "@electron-forge/core-utils@npm:8.1.1"
+  dependencies:
+    "@electron-forge/shared-types": "npm:8.1.1"
+    "@electron/rebuild": "npm:^4.2.0"
+    "@malept/cross-spawn-promise": "npm:^2.0.0"
+    debug: "npm:^4.3.1"
+    graceful-fs: "npm:^4.2.11"
+    semver: "npm:^7.2.1"
+  checksum: 10c0/005dbb7485319a727216d27971e972f9d70d712bd5dce20a78fae9df368e3c7be2cbdbfb85f9d92dba455c2d28279bf19a271bf84005b3df0e10e406ca1be7c1
+  languageName: node
+  linkType: hard
+
 "@electron-forge/core@npm:8.0.0-alpha.10":
   version: 8.0.0-alpha.10
   resolution: "@electron-forge/core@npm:8.0.0-alpha.10"
@@ -442,15 +456,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-msix@npm:8.0.0-alpha.10":
-  version: 8.0.0-alpha.10
-  resolution: "@electron-forge/maker-msix@npm:8.0.0-alpha.10"
+"@electron-forge/maker-msix@npm:8.1.1":
+  version: 8.1.1
+  resolution: "@electron-forge/maker-msix@npm:8.1.1"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.0-alpha.10"
-    "@electron-forge/maker-base": "npm:8.0.0-alpha.10"
-    "@electron-forge/shared-types": "npm:8.0.0-alpha.10"
+    "@electron-forge/core-utils": "npm:8.1.1"
+    "@electron-forge/maker-base": "npm:8.1.1"
+    "@electron-forge/shared-types": "npm:8.1.1"
     electron-windows-msix: "npm:^2.0.4"
-  checksum: 10c0/5e3c400be81ed2839797c633fd58736af2a40b8dccab1b70d161be4cef425f62dc20d13bba8133f1bdd0a9304edf7dbb6649e1b302f260d3b868ba5fa824969d
+  checksum: 10c0/e48c1491c9f57fee25ea86a51b62c0d49e63561f0bbaa7a95e630f6ee58735097b7e644862e78ce2cf1fbd5020288ba87e9b44161e2dbfddc5f8a9a008d67c3e
   languageName: node
   linkType: hard
 
@@ -2701,7 +2715,7 @@ __metadata:
   dependencies:
     "@electron-forge/cli": "npm:8.0.0-alpha.10"
     "@electron-forge/maker-deb": "npm:8.0.0-alpha.10"
-    "@electron-forge/maker-msix": "npm:8.0.0-alpha.10"
+    "@electron-forge/maker-msix": "npm:8.1.1"
     "@electron-forge/maker-rpm": "npm:8.0.1"
     "@electron-forge/maker-squirrel": "npm:8.0.1"
     "@electron-forge/maker-zip": "npm:8.0.0-alpha.10"
