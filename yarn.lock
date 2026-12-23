@@ -360,13 +360,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@electron-forge/cli@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/cli@npm:8.0.1"
+"@electron-forge/cli@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/cli@npm:8.1.2"
   dependencies:
-    "@electron-forge/core": "npm:8.0.1"
-    "@electron-forge/core-utils": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/core": "npm:8.1.2"
+    "@electron-forge/core-utils": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     "@electron/get": "npm:^5.1.0"
     commander: "npm:^11.1.0"
     debug: "npm:^4.3.1"
@@ -376,35 +376,35 @@ __metadata:
     electron-forge: dist/electron-forge.js
     electron-forge-vscode-nix: script/vscode.sh
     electron-forge-vscode-win: script/vscode.cmd
-  checksum: 10c0/8993c485db254f949a7b8655aaa72e0cba609e98270f26bf7dd00e85995d1239cc40dbe15fed5aa71c03e5b9ed3b92afe211245c08678a9f69cc6acb64f5c949
+  checksum: 10c0/a51e64d2747bfe7b142b2457b3c0a25458a87f0b07637bd71ea67367952426c5f9411d38b5fab81d5231e0103b2ebb71bd8dba90f4d68ce066027e81e37c95ad
   languageName: node
   linkType: hard
 
-"@electron-forge/core-utils@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/core-utils@npm:8.0.1"
+"@electron-forge/core-utils@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/core-utils@npm:8.1.2"
   dependencies:
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/shared-types": "npm:8.1.2"
     "@electron/rebuild": "npm:^4.2.0"
     "@malept/cross-spawn-promise": "npm:^2.0.0"
     debug: "npm:^4.3.1"
     graceful-fs: "npm:^4.2.11"
     semver: "npm:^7.2.1"
-  checksum: 10c0/b24600949704edebdc753eb595f5bc803d3772e741b01c431252cf8fcb4802e72397bb8e27d975e2ac7f594d75005f18e3de5295f85a4d129c7612de63153cd6
+  checksum: 10c0/c57b1de3c00f2233acfe843d59c419bce52eaa32a60e30e0dbe1d62a022da8734df98c810003836e586df3af547345950f639c8c639fd0d0a74d2c069b2d0912
   languageName: node
   linkType: hard
 
-"@electron-forge/core@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/core@npm:8.0.1"
+"@electron-forge/core@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/core@npm:8.1.2"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.1"
-    "@electron-forge/maker-base": "npm:8.0.1"
-    "@electron-forge/multi-logger": "npm:8.0.1"
-    "@electron-forge/plugin-base": "npm:8.0.1"
-    "@electron-forge/publisher-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
-    "@electron-forge/tracer": "npm:8.0.1"
+    "@electron-forge/core-utils": "npm:8.1.2"
+    "@electron-forge/maker-base": "npm:8.1.2"
+    "@electron-forge/multi-logger": "npm:8.1.2"
+    "@electron-forge/plugin-base": "npm:8.1.2"
+    "@electron-forge/publisher-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
+    "@electron-forge/tracer": "npm:8.1.2"
     "@electron/get": "npm:^5.1.0"
     "@electron/packager": "npm:^20.3.0"
     debug: "npm:^4.3.1"
@@ -412,149 +412,149 @@ __metadata:
     jiti: "npm:^2.4.2"
     listr2: "npm:^11.1.0"
     semver: "npm:^7.2.1"
-  checksum: 10c0/f8e192df51d1fa953d43743aef8dbe8e88ddee5dc2a6f5c2098188805ae3315187fd1e551fcf54c37e044aaa325eb1f84aeee235222aca047d1fb58f4d942624
+  checksum: 10c0/875d3b92688f29efb486c47c015f91ccafadbe7a6881eb56f50d528bd221e795f0f8cb0adf52387b8ba0950beb0688d12add08adcda6ce46befe750e0320b79b
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-base@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/maker-base@npm:8.0.1"
+"@electron-forge/maker-base@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/maker-base@npm:8.1.2"
   dependencies:
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/shared-types": "npm:8.1.2"
     which: "npm:^6.0.0"
-  checksum: 10c0/e5d2d5a9bda63b036a0f019fcf6ea4424701007df4bfb17a8e0919763285699aaf980c4eff8869e86bb5b1244bb8a753e60a13b2674450cedf3486df450bbb90
+  checksum: 10c0/674e630d36aed709b53f0b491739f9c611a9adf1e9d20adba9e2628e331d075ea92fa5453baec5e1c0c8160e74e137b13aa21152936ca588cca58356ff46c065
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-deb@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/maker-deb@npm:8.0.1"
+"@electron-forge/maker-deb@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/maker-deb@npm:8.1.2"
   dependencies:
-    "@electron-forge/maker-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/maker-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     electron-installer-debian: "npm:^4.0.0"
   dependenciesMeta:
     electron-installer-debian:
       optional: true
-  checksum: 10c0/66d27977ed0b7417f24a363cdca9927a3f8255874db88887ed23cc1a5b0bf9fca094e91aba23f86c88e2c93355bebc64a881d257418d0acb16a94cab4a246468
+  checksum: 10c0/a09c7b30239422d965ededbb97a573ac3457175a429b689d61776592328d2ef55fc7f9972dfebda32b7a05e52296872e806c75f269fb8d84ff17e1fcd1fd7cc5
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-msix@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/maker-msix@npm:8.0.1"
+"@electron-forge/maker-msix@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/maker-msix@npm:8.1.2"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.1"
-    "@electron-forge/maker-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/core-utils": "npm:8.1.2"
+    "@electron-forge/maker-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     electron-windows-msix: "npm:^2.0.4"
-  checksum: 10c0/7220ca383bb23555fb0639543e45e69faba4213306b66cc378625eb5693933763bb496f8fe6aafdf71b54dc1fad32efbcb72952eba8e9d35ffd95b024eb8100a
+  checksum: 10c0/6ea182bc36281521e3c09e0161e3a3a3f97687825c9ae38577bb077eaadd15829e2c2eb3df90bf909295ccdd64ef2588150ccb167a9c59ddd76288d050901465
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-rpm@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/maker-rpm@npm:8.0.1"
+"@electron-forge/maker-rpm@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/maker-rpm@npm:8.1.2"
   dependencies:
-    "@electron-forge/maker-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/maker-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     electron-installer-redhat: "npm:^4.0.0"
   dependenciesMeta:
     electron-installer-redhat:
       optional: true
-  checksum: 10c0/bab2d598bafdfee2605fa9abab8f5b164661af3bd3c16f70fa7147ca788b6a4e2ad7a9fbb46343cb86c832841d6bb3e92de14f57862ee806061896147d2a206d
+  checksum: 10c0/dd2369f81ce4d025fcc729b4572695d272c18c66637e2fe351930f1b1d0c9c90ace777ba1068ed35e259ac36dbc6b33594842acfca76e4d904ce2ee4e3df408c
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-squirrel@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/maker-squirrel@npm:8.0.1"
+"@electron-forge/maker-squirrel@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/maker-squirrel@npm:8.1.2"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.1"
-    "@electron-forge/maker-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/core-utils": "npm:8.1.2"
+    "@electron-forge/maker-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     electron-winstaller: "npm:^5.3.0"
   dependenciesMeta:
     electron-winstaller:
       optional: true
-  checksum: 10c0/342715d22a659256f7997598adab3c6cefb1689a5f41e9554ef3df62af37431a095f2a1553179c00f3ba231036642179ff0ed98e8e8d07b72ce62566566b3f64
+  checksum: 10c0/601e0f4a2f3c884667b2f302442a9320dc44245e4b57d47be3e3abbab9d7ec065e289e31467da55f0c8f313950005c93b090cd3478aaff6e04d91f0147bc8bab
   languageName: node
   linkType: hard
 
-"@electron-forge/maker-zip@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/maker-zip@npm:8.0.1"
+"@electron-forge/maker-zip@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/maker-zip@npm:8.1.2"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.1"
-    "@electron-forge/maker-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
-    cross-zip: "npm:^4.0.0"
-  checksum: 10c0/72ba2c6e371c70c4a2ebc010d1a11bbd170be54cdc34b3cf962474e9d549cc1d0dba0b7e747bd00d733d9480a1087bb13504c35eb61a912e3b7df872f0fdb35c
+    "@electron-forge/core-utils": "npm:8.1.2"
+    "@electron-forge/maker-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
+    cross-zip: "npm:^4.1.0"
+  checksum: 10c0/cce2d8e0e4228379b3eb04897da5aeee9de907dbf416923fa173ab67312bf3424272610ac7b5a95189793ff34c7b7feb9acd2f28981d60cc754bfaf01ab8aa66
   languageName: node
   linkType: hard
 
-"@electron-forge/multi-logger@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/multi-logger@npm:8.0.1"
+"@electron-forge/multi-logger@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/multi-logger@npm:8.1.2"
   dependencies:
     debug: "npm:^4.3.1"
     ink: "npm:^7.1.1"
     react: "npm:^19.2.0"
     string-width: "npm:^8.2.0"
     wrap-ansi: "npm:^10.0.0"
-  checksum: 10c0/6d4b3849339039b15e2cffa07ab121bd35877b1cc7c6f481482e4437c4ff35e257ae0a8534dacf53edfee34b53520f42e2248900de0b1f1cadd8411eb9660948
+  checksum: 10c0/56c95a79f7850af39287ebbded1cab5a1be51938567cfa268075ef2c73de7b89c0816ebad9d86007161c9558e9f2d92732e57c999b70cdc8f25629912d2b2034
   languageName: node
   linkType: hard
 
-"@electron-forge/plugin-base@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/plugin-base@npm:8.0.1"
+"@electron-forge/plugin-base@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/plugin-base@npm:8.1.2"
   dependencies:
-    "@electron-forge/shared-types": "npm:8.0.1"
-  checksum: 10c0/cfe24903cbc9eb5d311bfbbf863c94bdac790d7882a92013f4948cbcf07d6bffa862f03729133de799a62244c012eeeae3b69423463dbd603b1dfefe3cdb5a52
+    "@electron-forge/shared-types": "npm:8.1.2"
+  checksum: 10c0/663feb3c13a6d4df0e7d5da0918df78cbe913f513cfa0d06bc202421f163b673b6a21cd13e5b6c83a301cf447b9f8d568f02e4a07fd86485685bfcdd135289fa
   languageName: node
   linkType: hard
 
-"@electron-forge/plugin-fuses@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/plugin-fuses@npm:8.0.1"
+"@electron-forge/plugin-fuses@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/plugin-fuses@npm:8.1.2"
   dependencies:
-    "@electron-forge/plugin-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/plugin-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
   peerDependencies:
     "@electron/fuses": ^2.1.3
-  checksum: 10c0/8c112a283f779a286260c12c33e0eb288e403104aa2b8267e6dc0f78e6fc96a08546a673485e1ed9e4b5cf9064c153675c476b84c7f951b21a4eb48c159f556b
+  checksum: 10c0/ffce6cc7609dbf988e500c85d9d916d1df6e1f686dcbcfc0424b7f57ae3a22c8ba57bc2519465715cf5837db71719ffb65aab2786acd00bc2442e517a4c05c23
   languageName: node
   linkType: hard
 
-"@electron-forge/plugin-vite@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/plugin-vite@npm:8.0.1"
+"@electron-forge/plugin-vite@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/plugin-vite@npm:8.1.2"
   dependencies:
-    "@electron-forge/core-utils": "npm:8.0.1"
-    "@electron-forge/plugin-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/core-utils": "npm:8.1.2"
+    "@electron-forge/plugin-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     debug: "npm:^4.3.1"
     listr2: "npm:^11.1.0"
-  checksum: 10c0/c9925786c420995c0fea9153b52ab739bfcd50b56eb5f6adf8362b43666f80e0b7f9ac96e3c5c43422fb20e27f1436fc40795c2f6c8bd679af79722e651e09cc
+  checksum: 10c0/fc7b1eda75ef73901630b0a75d733b382cdd96231ab78a85355d2ccac830d805aafc950082256fa47bfe18011296083c7c460a1f3d1e6c76605ea56ac2a640b4
   languageName: node
   linkType: hard
 
-"@electron-forge/publisher-base@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/publisher-base@npm:8.0.1"
+"@electron-forge/publisher-base@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/publisher-base@npm:8.1.2"
   dependencies:
-    "@electron-forge/shared-types": "npm:8.0.1"
-  checksum: 10c0/8652c0f1559a3310f8437ede75a4285864925c28c7955b7841ec91f6663b046b6d0ad860eff39666931a89c9f357c64d909dac5f89c01ee8136ad7cb782a6959
+    "@electron-forge/shared-types": "npm:8.1.2"
+  checksum: 10c0/ad1b714f3aceb8fa23e9c0a88a94677ccc8346a9a23cabf6956a91fb91b39bb419571a3373b468954d0d310cb8a0babaa9630b475d9cccbdb79e7736605104f3
   languageName: node
   linkType: hard
 
-"@electron-forge/publisher-github@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/publisher-github@npm:8.0.1"
+"@electron-forge/publisher-github@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/publisher-github@npm:8.1.2"
   dependencies:
-    "@electron-forge/publisher-base": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/publisher-base": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     "@octokit/core": "npm:^5.2.1"
     "@octokit/plugin-retry": "npm:^6.1.0"
     "@octokit/request-error": "npm:^5.1.1"
@@ -562,28 +562,29 @@ __metadata:
     "@octokit/types": "npm:^6.1.2"
     debug: "npm:^4.3.1"
     mime-types: "npm:^2.1.25"
-  checksum: 10c0/b962691a53d8d1ca731340c9ca13621bb793a1b1979a08151518556a75486d7d1b2044d2f7b8ba1eb2b9751617d20e3e410390d323bf1e26cc1876b64ed3b1fe
+  checksum: 10c0/16ef45989ad4634c6b1f73498464019c2bb94d28986682ae74a2c992a5e046d687ca9a1557b70c24e48ec3b6ff28b69e84f5095088152e24ed853475c42dca4e
   languageName: node
   linkType: hard
 
-"@electron-forge/shared-types@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/shared-types@npm:8.0.1"
+"@electron-forge/shared-types@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/shared-types@npm:8.1.2"
   dependencies:
-    "@electron-forge/tracer": "npm:8.0.1"
+    "@electron-forge/multi-logger": "npm:8.1.2"
+    "@electron-forge/tracer": "npm:8.1.2"
     "@electron/packager": "npm:^20.3.0"
     "@electron/rebuild": "npm:^4.2.0"
     listr2: "npm:^11.1.0"
-  checksum: 10c0/756a9633b66fe6a7ccc75fd3958aebc398518b2ae34279f15abbf9475b0a3851b5f6e329fe7f1ff85864e2de61ad993717f3115ac62306491be53383140f29b2
+  checksum: 10c0/5f2465236a81333b700f53d0b430c5fc0d4301e91f23cb8b6887c9dba1acf5906ea2788c75ef34ce82258461afb6abaeadc9d97eae5426699e3fb8e1311b49fd
   languageName: node
   linkType: hard
 
-"@electron-forge/tracer@npm:8.0.1":
-  version: 8.0.1
-  resolution: "@electron-forge/tracer@npm:8.0.1"
+"@electron-forge/tracer@npm:8.1.2":
+  version: 8.1.2
+  resolution: "@electron-forge/tracer@npm:8.1.2"
   dependencies:
     chrome-trace-event: "npm:^1.0.3"
-  checksum: 10c0/22c340c95b886806e35c8f257461d1c95522000e458c01775db0022818603a8013c82a3987708d9c8cec0ae184ea5d17499a727cd35a0f0aa861bbd03ad816bf
+  checksum: 10c0/d0d99053f3c18d7efd0d8da4c6627b6e01d296ccd8a4a276d5aa07788a057de62ccbc9581a1447aaa23c6873a1e52a1a969b11a78b60313d9df66951e05ce78b
   languageName: node
   linkType: hard
 
@@ -700,8 +701,8 @@ __metadata:
   linkType: hard
 
 "@electron/packager@npm:^20.3.0":
-  version: 20.3.1
-  resolution: "@electron/packager@npm:20.3.1"
+  version: 20.3.0
+  resolution: "@electron/packager@npm:20.3.0"
   dependencies:
     "@electron-internal/extract-zip": "npm:^1.0.1"
     "@electron/asar": "npm:^4.0.1"
@@ -722,7 +723,7 @@ __metadata:
     yargs-parser: "npm:^22.0.0"
   bin:
     electron-packager: bin/electron-packager.mjs
-  checksum: 10c0/e2ca332130f610c108857ee19015c2be61933a40248b12c24e4abe74fb5cd3d215c8b850340af70438c16c84432d16ebbadca24e0e397143a228e98df0cade8a
+  checksum: 10c0/3c97b7b1da3f6fbc27c7d31d44a40f7bd4e8a12fa5956e370acd3416fe356c895a3df8c10df1a234334931dfeb1a811f0d705215abddaf5e22f11f4b8049fcf1
   languageName: node
   linkType: hard
 
@@ -2561,10 +2562,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-zip@npm:^4.0.0":
-  version: 4.0.1
-  resolution: "cross-zip@npm:4.0.1"
-  checksum: 10c0/06d737481854ee61376f2d6f80ce758cf543ef6a753300e45141f3d424e6790c2db19ccc86d07e10416bfdf3e1b30e5b3b8084619204b9931c7a0e694f54436c
+"cross-zip@npm:^4.1.0":
+  version: 4.1.0
+  resolution: "cross-zip@npm:4.1.0"
+  checksum: 10c0/245ec00a66cabf8f0042719819f03ab08c42585627a137abef0360738a7692b04b48283a4943e0602ca43130c8e754eb627b8aedd9655c46b315204af73a7b83
   languageName: node
   linkType: hard
 
@@ -2692,16 +2693,16 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "electron-fiddle@workspace:packages/app"
   dependencies:
-    "@electron-forge/cli": "npm:8.0.1"
-    "@electron-forge/maker-deb": "npm:8.0.1"
-    "@electron-forge/maker-msix": "npm:8.0.1"
-    "@electron-forge/maker-rpm": "npm:8.0.1"
-    "@electron-forge/maker-squirrel": "npm:8.0.1"
-    "@electron-forge/maker-zip": "npm:8.0.1"
-    "@electron-forge/plugin-fuses": "npm:8.0.1"
-    "@electron-forge/plugin-vite": "npm:8.0.1"
-    "@electron-forge/publisher-github": "npm:8.0.1"
-    "@electron-forge/shared-types": "npm:8.0.1"
+    "@electron-forge/cli": "npm:8.1.2"
+    "@electron-forge/maker-deb": "npm:8.1.2"
+    "@electron-forge/maker-msix": "npm:8.1.2"
+    "@electron-forge/maker-rpm": "npm:8.1.2"
+    "@electron-forge/maker-squirrel": "npm:8.1.2"
+    "@electron-forge/maker-zip": "npm:8.1.2"
+    "@electron-forge/plugin-fuses": "npm:8.1.2"
+    "@electron-forge/plugin-vite": "npm:8.1.2"
+    "@electron-forge/publisher-github": "npm:8.1.2"
+    "@electron-forge/shared-types": "npm:8.1.2"
     "@electron-internal/extract-zip": "npm:^1.0.8"
     "@electron/asar": "npm:^4.0.1"
     "@electron/fiddle-core": "workspace:*"
@@ -4611,14 +4612,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:^19.2.0":
-  version: 19.3.1
-  resolution: "react@npm:19.3.1"
-  checksum: 10c0/f0ed036d1223562c09c8347858ca712733ea6e27a30db709ee9c3f3f176d3e9e767afce735d59956addf3d030102e256bba82dea635fc1bdb0e01107e98fef10
-  languageName: node
-  linkType: hard
-
-"react@npm:^19.2.8":
+"react@npm:^19.2.0, react@npm:^19.2.8":
   version: 19.2.8
   resolution: "react@npm:19.2.8"
   checksum: 10c0/5f86bdb56426652fd6d989d30a6f2e603c057272c47c9ca3a3fbe190a3a39ee9ccce937d63cfc039717abed1b8891d6a499134bc35311acc07eafdacd86537cd
