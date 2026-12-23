@@ -255,7 +255,7 @@ jobs:
         run: echo "version=$(node -p "require('./packages/app/package.json').version")" >> "$GITHUB_OUTPUT"
       # Frame URLs: the renderer is served from app://main/, so its maps match
       # `~/assets/...`; main and preload frames read app:///.vite/build/....
-      - uses: getsentry/action-release@2e505a70ff06dac263413242aa3617fec90134e5 # v3.9.1
+      - uses: getsentry/action-release@83a53cd388fe80bdcb17f99958e3639774b6df01 # v3.9.2
         env:
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
           SENTRY_ORG: electronjs
@@ -264,7 +264,7 @@ jobs:
           release: Electron-Fiddle@${{ steps.version.outputs.version }}
           sourcemaps: ./packages/app/.vite/renderer/main_window
           url_prefix: '~/'
-      - uses: getsentry/action-release@2e505a70ff06dac263413242aa3617fec90134e5 # v3.9.1
+      - uses: getsentry/action-release@83a53cd388fe80bdcb17f99958e3639774b6df01 # v3.9.2
         env:
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
           SENTRY_ORG: electronjs
