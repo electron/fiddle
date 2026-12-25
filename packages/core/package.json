@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@electron-internal/extract-zip": "^1.0.8",
-    "@electron/get": "^5.0.0",
+    "@electron/get": "^5.1.1",
     "debug": "^4.4.3",
     "semver": "^7.5.4"
   },
