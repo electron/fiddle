@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { isReleaseList, toReleaseRows, visibleVersions } from './releases';
+import { isReleaseList, pickerGroups, toReleaseRows, visibleVersions } from './releases';
+import { defaultVersionFor } from './selection';
 import { row } from './test-helpers';
 
 const data = [
@@ -13,6 +14,45 @@ const data = [
 
 describe('toReleaseRows', () => {
   const options = { platform: 'linux', arch: 'x64' };
+
+  it('does not offer to install an unavailable Windows ia32 release', () => {
+    const rows = toReleaseRows([{ version: '44.5.1' }, { version: '43.1.0' }], {
+      platform: 'win32',
+      arch: 'ia32',
+    });
+    expect(rows.map(({ version, supported }) => ({ version, supported }))).toEqual([
+      { version: '44.5.1', supported: false },
+      { version: '43.1.0', supported: true },
+    ]);
+    expect(
+      defaultVersionFor(
+        rows,
+        { kind: 'release', version: '44.5.1' },
+        {
+          release: (version) => rows.find((row) => row.version === version),
+          localBuild: () => undefined,
+        },
+      ),
+    ).toEqual({ kind: 'release', version: '43.1.0' });
+    const settings = {
+      channels: ['stable' as const],
+      showObsolete: true,
+      showNotDownloaded: true,
+    };
+    expect(visibleVersions(rows, settings, () => false)).toEqual(['43.1.0']);
+    const entries = pickerGroups({
+      rows,
+      settings,
+      installs: {},
+      localBuilds: [],
+    }).flatMap((group) => group.entries);
+    expect(
+      entries.map(({ label, state, disabled }) => ({ label, state, disabled })),
+    ).toEqual([
+      { label: '44.5.1', state: 'unsupported', disabled: true },
+      { label: '43.1.0', state: 'missing', disabled: false },
+    ]);
+  });
 
   it('sorts newest first and flags obsolete majors', () => {
     const rows = toReleaseRows(data, options);
