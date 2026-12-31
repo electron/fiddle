@@ -87,14 +87,29 @@ export function getOldestSupportedMajor(
 
 /**
  * False for releases this platform can't run: macOS arm64 needs 11 or later,
- * Windows arm64 needs 6.0.8 or later. Non-semver versions pass.
+ * Windows arm64 needs 6.0.8 or later. Official Windows ia32 and Linux
+ * 32-bit ARM releases end at 44.0.0-alpha.3 and nightly 20260713.
+ * Non-semver versions pass.
  */
 export function isSupportedOnPlatform(
   version: string,
   platform: string,
   arch: string,
 ): boolean {
-  if (!semver.valid(version) || arch !== 'arm64') return true;
+  const parsed = semver.parse(version);
+  if (!parsed) return true;
+
+  if (
+    (platform === 'win32' && arch === 'ia32') ||
+    (platform === 'linux' && (arch === 'arm' || arch === 'armv7l'))
+  ) {
+    // Match the upstream Electron download support cutoffs.
+    const firstUnsupported =
+      parsed.prerelease[0] === 'nightly' ? '45.0.0-nightly.20260714' : '44.0.0-alpha.4';
+    return semver.lt(parsed, firstUnsupported);
+  }
+
+  if (arch !== 'arm64') return true;
   if (platform === 'darwin') return !semver.lt(version, '11.0.0');
   if (platform === 'win32')
     return semver.satisfies(version, '>=6.0.8', { includePrerelease: true });

@@ -111,6 +111,31 @@ describe('platform limits', () => {
     expect(isSupportedOnPlatform('1.0.0', 'win32', 'x64')).toBe(true);
   });
 
+  it.each([
+    ['win32', 'ia32'],
+    ['linux', 'arm'],
+    ['linux', 'armv7l'],
+  ])('requires an official 32-bit build on %s %s', (platform, arch) => {
+    expect(isSupportedOnPlatform('43.1.0', platform, arch)).toBe(true);
+    expect(isSupportedOnPlatform('44.0.0-alpha.3', platform, arch)).toBe(true);
+    expect(isSupportedOnPlatform('44.0.0-alpha.4', platform, arch)).toBe(false);
+    expect(isSupportedOnPlatform('44.0.0', platform, arch)).toBe(false);
+    expect(isSupportedOnPlatform('44.5.1', platform, arch)).toBe(false);
+    expect(isSupportedOnPlatform('45.0.0-nightly.20260713', platform, arch)).toBe(true);
+    expect(isSupportedOnPlatform('45.0.0-nightly.20260714', platform, arch)).toBe(false);
+    expect(isSupportedOnPlatform('46.0.0-nightly.20260715', platform, arch)).toBe(false);
+  });
+
+  it.each([
+    ['win32', 'x64'],
+    ['win32', 'arm64'],
+    ['linux', 'x64'],
+    ['linux', 'arm64'],
+    ['darwin', 'arm64'],
+  ])('still permits Electron 44 on %s %s', (platform, arch) => {
+    expect(isSupportedOnPlatform('44.5.1', platform, arch)).toBe(true);
+  });
+
   it('allows everything elsewhere and non-semver versions', () => {
     expect(isSupportedOnPlatform('1.0.0', 'linux', 'arm64')).toBe(true);
     expect(isSupportedOnPlatform('local', 'darwin', 'arm64')).toBe(true);
